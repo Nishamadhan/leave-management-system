@@ -1,0 +1,4 @@
+out/
+config/db.properties
+*.class
+.vscode/
